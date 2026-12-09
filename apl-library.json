@@ -1,20 +1,20 @@
 {
-  "name": "itypes",
-  "package": "itypes",
-  "version": "1.0.0",
-  "title": "مكتبة itypes — مكتبة itypes للغة APL للغة APL",
-  "description": "مكتبة itypes للغة APL. كلمات عربية للغة APL تلف حزمة itypes.",
-  "entry": "itypes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "itypes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "itypes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-itypes"
+ "name": "itypes",
+ "package": "itypes",
+ "version": "1.0.0",
+ "title": "مكتبة itypes للغة APL",
+ "description": "مكتبة itypes للغة APL. كلمات عربية للغة APL تلف حزمة itypes.",
+ "entry": "itypes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "itypes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "itypes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-itypes"
 }
